@@ -68,10 +68,10 @@
     "clean": "rm -rf dist",
     "lint": "run-p js:lint",
     "test": "run-p js:test",
-    "build": "run-p *:build",
+    "build": "node init && run-p *:build",
     "docs": "harp compile src/docs docs",
     "prepublish": "run-s clean lint test build docs",
-    "start": "run-s prepublish"
+    "start": "node init && run-s prepublish"
   },
   "npmName": "bootstrap-switch",
   "npmFileMap": [
