@@ -53,8 +53,8 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # custom
 test/
 test.html
+config.bat
